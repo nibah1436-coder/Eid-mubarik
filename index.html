@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Eid Mubarak ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7,#ffc3a0);
+    font-family:'Poppins',sans-serif;
+    position:relative;
+}
+
+/* Floating Hearts */
+.heart{
+    position:absolute;
+    color:#ff2e63;
+    font-size:20px;
+    animation:float 8s linear infinite;
+    opacity:0.8;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0.5);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+/* Kiss Marks */
+.kiss{
+    position:absolute;
+    font-size:24px;
+    animation:kissFloat 10s linear infinite;
+    opacity:0.75;
+}
+
+@keyframes kissFloat{
+    0%{
+        transform:translateY(100vh) rotate(0deg);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Card */
+.card{
+    width:90%;
+    max-width:500px;
+    padding:40px 30px;
+    border-radius:30px;
+    text-align:center;
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(12px);
+    border:2px solid rgba(255,255,255,0.4);
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+    position:relative;
+    z-index:10;
+    animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 20px rgba(255,255,255,0.4);
+    }
+    to{
+        box-shadow:0 0 40px rgba(255,105,180,0.8);
+    }
+}
+
+.moon{
+    font-size:70px;
+    animation:swing 3s ease-in-out infinite;
+}
+
+@keyframes swing{
+    0%,100%{
+        transform:rotate(-5deg);
+    }
+    50%{
+        transform:rotate(5deg);
+    }
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:65px;
+    color:white;
+    margin-top:10px;
+    text-shadow:0 0 15px rgba(255,255,255,0.9);
+}
+
+.message{
+    margin-top:15px;
+    color:white;
+    font-size:18px;
+    line-height:1.8;
+    font-weight:300;
+}
+
+.love{
+    margin-top:25px;
+    font-size:22px;
+    color:white;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.15);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Sparkles */
+.sparkle{
+    position:absolute;
+    width:6px;
+    height:6px;
+    background:white;
+    border-radius:50%;
+    animation:sparkle 4s linear infinite;
+}
+
+@keyframes sparkle{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    30%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-100vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<script>
+for(let i=0;i<40;i++){
+    let heart=document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML='❤';
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.animationDuration=(5+Math.random()*5)+'s';
+    heart.style.fontSize=(15+Math.random()*30)+'px';
+    document.body.appendChild(heart);
+}
+
+for(let i=0;i<25;i++){
+    let kiss=document.createElement('div');
+    kiss.classList.add('kiss');
+    kiss.innerHTML='💋';
+    kiss.style.left=Math.random()*100+'vw';
+    kiss.style.animationDuration=(6+Math.random()*6)+'s';
+    kiss.style.fontSize=(20+Math.random()*30)+'px';
+    document.body.appendChild(kiss);
+}
+
+for(let i=0;i<60;i++){
+    let sparkle=document.createElement('div');
+    sparkle.classList.add('sparkle');
+    sparkle.style.left=Math.random()*100+'vw';
+    sparkle.style.animationDuration=(3+Math.random()*5)+'s';
+    document.body.appendChild(sparkle);
+}
+</script>
+
+<!-- Card -->
+<div class="card">
+    <div class="moon">🌙✨</div>
+
+    <h1>Eid Mubarak</h1>
+
+    <div class="message">
+        May your Eid be filled with endless happiness,  
+        warm hugs, sweet moments, and lots of love 💖<br><br>
+
+        Sending you millions of hearts, kisses, smiles,
+        and beautiful duas on this special day ✨
+    </div>
+
+    <div class="love">
+        ❤️💋 Made With Love 💋❤️
+    </div>
+</div>
+
+</body>
+</html>
